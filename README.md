@@ -1,13 +1,32 @@
+# Illustrate Nvim
+
+🎨 Illustrate is a lua plugin for neovim that lets you quickly create, search and open vector files (in software such Inkscape, Adobe Illustrator, or Affinity Designer 2) from within neovim while working with LaTeX, Markdown or Typst documents
+
+<img src="https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff&style=for-the-badge" alt="Neovim" /> <img src="https://img.shields.io/badge/Made%20With%20Lua-2C2D72?logo=lua&logoColor=fff&style=for-the-badge" alt="made with lua" > <img src="https://img.shields.io/github/actions/workflow/status/rpapallas/illustrate.nvim/default.yaml?branch=master">
+
+## Table of contents
+
+- [YouTube Video - Walk-through/tutorial (click to watch)](#youtube-video---walk-throughtutorial-click-to-watch)
+- [Features](#features)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Using `.svg` and `.ai` files directly in LaTeX](#using-svg-and-ai-files-directly-in-latex)
+- [LaTeX Examples](#latex-examples)
+- [Example 0 - Flat project](#example-0---flat-project)
+- [Example 1 - Chapters with a figures directory already in root](#example-1---chapters-with-a-figures-directory-already-in-root)
+- [Example 2 - Chapters without a figures directory anywhere](#example-2---chapters-without-a-figures-directory-anywhere)
+- [Example 3 - Chapters with their own figures directory](#example-3---chapters-with-their-own-figures-directory)
+- [Contributions, feedback and requests](#contributions-feedback-and-requests)
+- [Other notes](#other-notes)
+
+---
+
 <h1 align="center">🎨 Illustrate</h1>
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff&style=for-the-badge" alt="Neovim" />
-<img src="https://img.shields.io/badge/Made%20With%20Lua-2C2D72?logo=lua&logoColor=fff&style=for-the-badge" alt="made with lua" >
-
 <br/>
 <a href="https://github.com/rpapallas/illustrate.nvim/actions/workflows/default.yaml/badge.svg" alt="GitHub Actions">
-<img src="https://img.shields.io/github/actions/workflow/status/rpapallas/illustrate.nvim/default.yaml?branch=master">
 </a>
 
 Illustrate is a lua plugin for neovim that lets you quickly create, search
@@ -154,7 +173,6 @@ overwrite these options by adding them as key-value pairs in the
 | `text_templates`                                    | Template LaTeX, Markdown or Typst code to insert into the document on the creation of a new figure.                                                                                                                                                                                                            |
 | `default_app`                                       | Defines which app to use to open `svg` or `ai` files: `inkscape`, `illustrator`, or `affinity2`).                                                                                                                                                                                                            |
 
-
 <details>
 <summary>Default Config File Example</summary>
 
@@ -266,7 +284,6 @@ If you edit `main.tex`, illustrate.nvim will create a `figures` directory the
 next time you attempt to create a new figure, if a `figures` directory does not
 already exists.
 
-
 ### Example 1 - Chapters with a figures directory already in root
 
 The example is a latex document where main content is split into chapters
@@ -357,3 +374,10 @@ GitHub issue for those.
 
 * This plugin is inspired from [this](https://github.com/gillescastel/inkscape-figures) Python project from [Gilles Castel](https://github.com/gillescastel) and his excellent blog post [here](https://castel.dev/post/lecture-notes-2/), but extended to support Adobe Illustrator and be a native lua plugin for neovim.
 
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`Apache-2.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
